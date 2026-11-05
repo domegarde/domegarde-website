@@ -1,9 +1,9 @@
 ---
 title: Calendrier du bailleur en France
 excerpt: Les dates qui comptent pour un bailleur en France sur l'année à venir, chacune avec sa source et le jour de notre dernière vérification, et un fichier pour les ajouter à votre agenda. Gratuit, sans compte.
-updated: 2026-10-16
+updated: 2026-11-05
 ---
-**Dernière vérification : 16 octobre 2026.** Chaque date indique notre degré de certitude : date fixe, date attendue (le calendrier habituel de l'Insee), mois seul, ou obligation récurrente sans date fixe. Quand une date n'est pas encore publiée, nous le disons au lieu de deviner.
+**Dernière vérification : 16 octobre 2026 ; les éléments portant une date plus récente ont été revérifiés depuis.** Chaque date indique notre degré de certitude : date fixe, date attendue (le calendrier habituel de l'Insee), mois seul, ou obligation récurrente sans date fixe. Quand une date n'est pas encore publiée, nous le disons au lieu de deviner.
 
 {{calendar}}
 

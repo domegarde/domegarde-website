@@ -7,7 +7,8 @@ Nothing on these pages is sent to a server: the calculator runs in the browser (
 import datetime, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CHECKED = "2026-10-16"   # the day the facts below were last checked against their sources
+CHECKED = "2026-10-16"   # the day the facts below were last checked against their sources (an entry can carry its own later date: chk=)
+BUILT = "2026-11-05"      # the day the calendar was last rebuilt: dated items before it are left out of the .ics file
 MONTHS = {"en": ["January","February","March","April","May","June","July","August","September","October","November","December"],
           "fr": ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]}
 def esc(s): return html.escape(s, quote=True)
@@ -98,7 +99,7 @@ def irl_table(lang):
 SRC = {
     "newlease": ("Service-Public: new lease models from 1 October 2026", "Service-Public : les nouveaux modèles de bail au 1er octobre 2026", "https://www.service-public.gouv.fr/particuliers/actualites/A19067"),
     "tf": ("Service-Public: property tax 2026, deadline to pay", "Service-Public : taxe foncière 2026, date limite de paiement", "https://www.service-public.gouv.fr/particuliers/actualites/A15144"),
-    "cap": ("ANIL: the rent-cap trial", "ANIL : l'expérimentation de l'encadrement des loyers", "https://www.anil.org/aj-experimentation-encadrement-niveau-loyers-zones-tendues/"),
+    "cap": ("Service-Public: rent caps in high-demand areas (verified 1 November 2026)", "Service-Public : encadrement des loyers en zone tendue (vérifié le 1er novembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314"),
     "cfe": ("Service-Public: business property tax (CFE)", "Service-Public : cotisation foncière des entreprises (CFE)", "https://entreprendre.service-public.gouv.fr/vosdroits/F23547"),
     "vac": ("Service-Public: one vacancy tax from 2027 (loi 2026-103, art. 108)", "Service-Public : une taxe unique sur la vacance dès 2027 (loi 2026-103, art. 108)", "https://www.service-public.gouv.fr/particuliers/actualites/A18896"),
     "irl": ("INSEE: IRL, series 001515333", "Insee : IRL, série 001515333", "https://www.insee.fr/fr/statistiques/serie/001515333"),
@@ -110,11 +111,11 @@ SRC = {
 }
 # kind: fixed (a date set by law or by the tax office) | expected (INSEE's usual timing) | month (only the month is known) | yearly (no fixed date)
 CAL = [
-    dict(k="newlease", iso="2026-10-01", kind="inforce",
+    dict(k="newlease", chk="2026-11-05", iso="2026-10-01", kind="inforce",
          when=("From 1 October 2026", "À partir du 1er octobre 2026"),
          title=("New model leases apply", "Les nouveaux modèles de bail s'appliquent"),
-         what=("Leases signed or renewed from this date use the new model set by décret 2026-596 of 6 July 2026. It covers empty and furnished lets and single-lease flatshares, not mobility leases or holiday lets.",
-               "Les baux conclus ou renouvelés à partir de cette date suivent le nouveau modèle fixé par le décret 2026-596 du 6 juillet 2026. Il couvre les locations vides, meublées et les colocations à bail unique, pas les baux mobilité ni les locations saisonnières."),
+         what=("Leases signed or renewed from this date use the new model set by décret 2026-596 of 6 July 2026. It covers empty and furnished lets and single-lease flatshares, not mobility leases or holiday lets. An arrêté of 9 October 2026 also updates the information notice: Service-Public says the new notice goes with leases signed or renewed from 18 October 2026.",
+               "Les baux conclus ou renouvelés à partir de cette date suivent le nouveau modèle fixé par le décret 2026-596 du 6 juillet 2026. Il couvre les locations vides, meublées et les colocations à bail unique, pas les baux mobilité ni les locations saisonnières. Un arrêté du 9 octobre 2026 met aussi à jour la notice d'information : selon Service-Public, la nouvelle notice accompagne les baux conclus ou renouvelés à partir du 18 octobre 2026."),
          who=("Anyone signing or renewing a lease", "Toute personne qui signe ou renouvelle un bail")),
     dict(k="tf", iso="2026-10-20", kind="fixed",
          when=("20 October 2026", "20 octobre 2026"),
@@ -122,11 +123,11 @@ CAL = [
          what=("Online payment is due by midnight on 20 October 2026; other payment methods by 15 October. Your own notice shows your date and amount.",
                "Le paiement en ligne est dû avant minuit le 20 octobre 2026 ; les autres modes de paiement avant le 15 octobre. Votre avis indique votre date et votre montant."),
          who=("Owners", "Les propriétaires")),
-    dict(k="cap", iso="2026-11-25", kind="fixed",
-         when=("25 November 2026 (24 on one official page)", "25 novembre 2026 (24 sur une page officielle)"),
+    dict(k="cap", chk="2026-11-05", iso="2026-11-24", kind="fixed",
+         when=("24 November 2026 (23 or 25 in some sources)", "24 novembre 2026 (23 ou 25 selon certaines sources)"),
          title=("Rent-cap trial due to end unless Parliament extends it", "Fin prévue de l'expérimentation de l'encadrement des loyers, sauf prolongation"),
-         what=("ANIL and the Assemblée nationale bill no. 2039 give 25 November; one Service-Public page says 24. The legal text must settle it. Until then the cap still applies where it applies. See our post for where things stand.",
-               "L'ANIL et la proposition de loi n° 2039 de l'Assemblée nationale indiquent le 25 novembre ; une page de Service-Public indique le 24. Le texte de loi doit trancher. D'ici là, l'encadrement s'applique là où il s'applique. Voir notre article pour le point sur le dossier."),
+         what=("Service-Public (verified 1 November 2026) and Public Sénat say 24 November; the Senate's committee says 23, and ANIL and the Assemblée bill no. 2039 say 25. The Senate voted a two-year extension on 21 October; the Assemblée nationale must now vote it unchanged (press reports say 18 or 19 November, not confirmed by its agenda). Until the scheme ends the cap applies where it applies. See our post for where things stand.",
+               "Service-Public (vérifié le 1er novembre 2026) et Public Sénat indiquent le 24 novembre ; la commission du Sénat indique le 23, et l'ANIL et la proposition de loi n° 2039 de l'Assemblée le 25. Le Sénat a voté une prolongation de deux ans le 21 octobre ; l'Assemblée nationale doit maintenant la voter sans modification (la presse indique le 18 ou le 19 novembre, non confirmé par son ordre du jour). Tant que le dispositif dure, l'encadrement s'applique là où il s'applique. Voir notre article pour le point sur le dossier."),
          who=("Landlords in the nine territories", "Les bailleurs des neuf territoires"), post="blog-rent-caps-trial-ending"),
     dict(k="cfe", iso="2026-12-15", kind="fixed",
          when=("15 December 2026", "15 décembre 2026"),
@@ -162,7 +163,7 @@ CAL = [
          title=("IRL for Q2 2027 expected", "IRL du T2 2027 attendu"),
          what=("The Q2 2026 figure was published on 12 July 2026.", "L'IRL du T2 2026 a été publié le 12 juillet 2026."),
          who=("Landlords revising rent", "Les bailleurs qui révisent le loyer"), tool="irl"),
-    dict(k="relet", iso="2027-07-31", kind="fixed",
+    dict(k="relet", chk="2026-11-05", iso="2027-07-31", kind="fixed",
          when=("31 July 2027", "31 juillet 2027"),
          title=("Cap on rent increases at relet or renewal: due to end unless renewed", "Plafonnement des hausses à la relocation ou au renouvellement : fin prévue sauf reconduction"),
          what=("A decree of 20 July 2026 extends to 31 July 2027 the cap on rent increases when a home is relet or a lease renewed in high-demand (zone tendue) communes.",
@@ -203,9 +204,9 @@ def calendar_html(lang):
         if e.get("tool"): links += f' · <a href="{TOOL_PAGE[e["tool"]][lang]}">{u["tool"]}</a>'
         if e.get("post"): links += f' · <a href="{post_url("blog-rent-caps-trial-ending", lang)}">{u["read"]}</a>'
         when = e["when"][i]
-        items.append(f'''<li class="cal-item cal-{e["kind"]}"><div class="cal-when"><span class="cal-date">{esc(when)}</span> <span class="log-tag">{KIND[lang][e["kind"]]}</span></div>
+        items.append(f'''<li class="cal-item cal-{e["kind"]}"{(' data-date="' + e["iso"] + '"') if e["iso"] and e["kind"] in ("fixed", "expected") else ""}><div class="cal-when"><span class="cal-date">{esc(when)}</span> <span class="log-tag">{KIND[lang][e["kind"]]}</span></div>
 <div class="cal-body"><h2>{esc(e["title"][i])}</h2><p>{esc(e["what"][i])}</p>
-<p class="form-note"><strong>{u["who"]}{" :" if lang == "fr" else ":"}</strong> {esc(e["who"][i])}<br>{u["src"]}{" :" if lang == "fr" else ":"} {links} · {u["checked"]} {fdate(CHECKED, lang)}</p></div></li>''')
+<p class="form-note"><strong>{u["who"]}{" :" if lang == "fr" else ":"}</strong> {esc(e["who"][i])}<br>{u["src"]}{" :" if lang == "fr" else ":"} {links} · {u["checked"]} {fdate(e.get("chk", CHECKED), lang)}</p></div></li>''')
     return '<ol class="cal-list">\n' + "\n".join(items) + "\n</ol>"
 
 # ------------------------------------------------------------------ the calendar file (.ics)
@@ -225,11 +226,11 @@ def ics_file(lang):
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Domegarde//Landlord calendar//" + lang.upper(), "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
          "X-WR-CALNAME:" + _text(name), "X-WR-TIMEZONE:Europe/Paris"]
     for n, e in enumerate(CAL):
-        if not e["iso"] or e["kind"] == "inforce": continue
+        if not e["iso"] or e["kind"] == "inforce" or e["iso"] < BUILT: continue   # past dates are left out of the file
         d = e["iso"].replace("-", ""); end = (datetime.date.fromisoformat(e["iso"]) + datetime.timedelta(days=1)).strftime("%Y%m%d")
         title = e["title"][i] + (" (" + KIND[lang]["expected"].lower() + ")" if e["kind"] == "expected" else "")
-        desc = f'{e["when"][i]}. {e["what"][i]} {CALUI[lang]["src"]}: {SRC[e["k"]][2]} ({CALUI[lang]["checked"]} {fdate(CHECKED, lang)}).'
-        L += ["BEGIN:VEVENT", f"UID:domegarde-calendar-{lang}-{n}-{e['iso']}@domegarde.com", "DTSTAMP:20261016T120000Z",
+        desc = f'{e["when"][i]}. {e["what"][i]} {CALUI[lang]["src"]}: {SRC[e["k"]][2]} ({CALUI[lang]["checked"]} {fdate(e.get("chk", CHECKED), lang)}).'
+        L += ["BEGIN:VEVENT", f"UID:domegarde-calendar-{lang}-{n}-{e['iso']}@domegarde.com", "DTSTAMP:20261105T120000Z",
               f"DTSTART;VALUE=DATE:{d}", f"DTEND;VALUE=DATE:{end}", "SUMMARY:" + _text("Domegarde: " + title if lang == "en" else "Domegarde : " + title),
               "DESCRIPTION:" + _text(desc), "TRANSP:TRANSPARENT",
               "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + _text(title), "TRIGGER:-P7D", "END:VALARM", "END:VEVENT"]

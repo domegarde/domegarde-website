@@ -1,9 +1,9 @@
 ---
 title: Landlord's calendar for France
 excerpt: The dates that matter to a landlord in France over the next year, each with its source and the day we last checked it, and a file to add them to your own calendar. Free, no account.
-updated: 2026-10-16
+updated: 2026-11-05
 ---
-**Last checked: 16 October 2026.** Each date below shows how sure we are of it: a fixed date, an expected date (INSEE's usual timing), a month only, or a recurring duty with no fixed date. If a date is not published yet, we say so instead of guessing.
+**Last checked: 16 October 2026; the items shown with a later date were re-checked since.** Each date below shows how sure we are of it: a fixed date, an expected date (INSEE's usual timing), a month only, or a recurring duty with no fixed date. If a date is not published yet, we say so instead of guessing.
 
 {{calendar}}
 

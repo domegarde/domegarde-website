@@ -831,6 +831,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .rv-meta, .rv-links { margin: 4px 0 0 !important; font-size: 0.9rem; color: var(--ink-soft); }
 .ph-example { margin-top: 12px; padding: 12px 16px; background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--ink-soft); border-radius: 8px; }
 .ph-example .ph-label { color: var(--ink-soft); }
+.cal-item.cal-past .cal-date { text-decoration: line-through; text-decoration-thickness: 1px; }
 .ph-toggle { margin: 4px 0 8px; white-space: normal; max-width: 100%; text-align: left; height: auto; }
 .ph-preview .ph-guide { display: none; }
 .ph-preview .ph { border-style: solid; border-width: 1px; border-color: var(--border); background: transparent; padding: 14px 18px; margin: 18px 0; }

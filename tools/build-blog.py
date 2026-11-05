@@ -85,7 +85,7 @@ PAGES = {  # simple pages written as text files: key -> output file per language
     "tools": {"files": {"en": "tools.html", "fr": "outils.html"}, "eyebrow": {"en": "Free tools", "fr": "Outils gratuits"}},
     "irl": {"files": {"en": "irl-calculator.html", "fr": "calculateur-irl.html"}, "eyebrow": {"en": "Free tool", "fr": "Outil gratuit"}, "scripts": ["/irl.js"]},
     "deposit": {"files": {"en": "deposit-calculator.html", "fr": "calculateur-depot-garantie.html"}, "eyebrow": {"en": "Free tool", "fr": "Outil gratuit"}, "scripts": ["/deposit.js"]},
-    "calendar": {"files": {"en": "landlord-calendar.html", "fr": "calendrier-bailleur.html"}, "eyebrow": {"en": "Free tool", "fr": "Outil gratuit"}},
+    "calendar": {"files": {"en": "landlord-calendar.html", "fr": "calendrier-bailleur.html"}, "eyebrow": {"en": "Free tool", "fr": "Outil gratuit"}, "scripts": ["/calendar.js"]},
     "story": {"files": {"en": "our-story.html", "fr": "notre-histoire.html"}, "eyebrow": {"en": "The people behind it", "fr": "Les personnes derrière Domegarde"}},
     "different": {"files": {"en": "how-we-are-different.html", "fr": "en-quoi-nous-different.html"}, "eyebrow": {"en": "How we are different", "fr": "Notre différence"}},
     "obligations": {"files": {"en": "obligations.html", "fr": "obligations-bailleur.html"}, "eyebrow": {"en": "Legal duties", "fr": "Obligations légales"}},
