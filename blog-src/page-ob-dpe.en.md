@@ -1,13 +1,14 @@
 ---
 title: Energy performance certificate (DPE)
 excerpt: The rating decides whether you can let at all. G has been banned since January 2025, F is banned from January 2028, and F and G rents are frozen meanwhile.
-updated: 2026-10-17
+updated: 2026-12-11
 status: draft
 stage: 0
 tier: stops
 order: 1
 reviewer: A lawyer for the substance; Claudia for the French
 review:
+- Updated 11 December 2026: the housing bill moved. The Assemblée adopted a different text on 24 November (no. 372, read: its article 6 replaces the energy-class test with a final-energy threshold and deletes several paragraphs of article 6 of the 1989 law); the joint committee failed on 2 December; a new reading is under way. Nothing is law, and the letting bans above still apply. See the DPE draft post.
 - Updated 16 October 2026: the letting bans (G 2025, F 2028, E 2034), the 10-year validity, the F and G rent freeze and the 1 January 2027 electricity factor were checked against Service-Public. The housing bill (article 6) could change the bans if it passes: re-check. See the DPE draft post.
 - Check every figure, date, article number and fine against the primary text. The catalogue was written from secondary sources and Légifrance could not be read.
 - Cost and time ranges are Paris-area market estimates, not law: label them as estimates or remove them.

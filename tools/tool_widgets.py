@@ -8,7 +8,7 @@ import datetime, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHECKED = "2026-10-16"   # the day the facts below were last checked against their sources (an entry can carry its own later date: chk=)
-BUILT = "2026-11-05"      # the day the calendar was last rebuilt: dated items before it are left out of the .ics file
+BUILT = "2026-12-11"      # the day the calendar was last rebuilt: dated items before it are left out of the .ics file
 MONTHS = {"en": ["January","February","March","April","May","June","July","August","September","October","November","December"],
           "fr": ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]}
 def esc(s): return html.escape(s, quote=True)
@@ -99,11 +99,12 @@ def irl_table(lang):
 SRC = {
     "newlease": ("Service-Public: new lease models from 1 October 2026", "Service-Public : les nouveaux modèles de bail au 1er octobre 2026", "https://www.service-public.gouv.fr/particuliers/actualites/A19067"),
     "tf": ("Service-Public: property tax 2026, deadline to pay", "Service-Public : taxe foncière 2026, date limite de paiement", "https://www.service-public.gouv.fr/particuliers/actualites/A15144"),
-    "cap": ("Service-Public: rent caps in high-demand areas (verified 1 November 2026)", "Service-Public : encadrement des loyers en zone tendue (vérifié le 1er novembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314"),
+    "cap": ("Sénat: legislative file of the rent-cap law (loi n° 2026-1072)", "Sénat : dossier législatif de la loi sur l'encadrement des loyers (loi n° 2026-1072)", "https://www.senat.fr/dossier-legislatif/ppl25-217.html"),
     "cfe": ("Service-Public: business property tax (CFE)", "Service-Public : cotisation foncière des entreprises (CFE)", "https://entreprendre.service-public.gouv.fr/vosdroits/F23547"),
     "vac": ("Service-Public: one vacancy tax from 2027 (loi 2026-103, art. 108)", "Service-Public : une taxe unique sur la vacance dès 2027 (loi 2026-103, art. 108)", "https://www.service-public.gouv.fr/particuliers/actualites/A18896"),
     "irl": ("INSEE: IRL, series 001515333", "Insee : IRL, série 001515333", "https://www.insee.fr/fr/statistiques/serie/001515333"),
     "ir": ("Service-Public: income tax return", "Service-Public : déclaration de revenus", "https://www.service-public.gouv.fr/particuliers/vosdroits/F359"),
+    "dpe": ("Service-Public: energy performance diagnosis (DPE)", "Service-Public : diagnostic de performance énergétique (DPE)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F16096"),
     "relet": ("Service-Public: rent increases capped until 31 July 2027", "Service-Public : plafonnement des hausses prolongé jusqu'au 31 juillet 2027", "https://www.service-public.gouv.fr/particuliers/actualites/A17566"),
     "rev": ("Service-Public: rent revision during a lease", "Service-Public : révision du loyer en cours de bail", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1311"),
     "dep": ("Service-Public: security deposit", "Service-Public : dépôt de garantie", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269"),
@@ -123,11 +124,11 @@ CAL = [
          what=("Online payment is due by midnight on 20 October 2026; other payment methods by 15 October. Your own notice shows your date and amount.",
                "Le paiement en ligne est dû avant minuit le 20 octobre 2026 ; les autres modes de paiement avant le 15 octobre. Votre avis indique votre date et votre montant."),
          who=("Owners", "Les propriétaires")),
-    dict(k="cap", chk="2026-11-05", iso="2026-11-24", kind="fixed",
-         when=("24 November 2026 (23 or 25 in some sources)", "24 novembre 2026 (23 ou 25 selon certaines sources)"),
-         title=("Rent-cap trial due to end unless Parliament extends it", "Fin prévue de l'expérimentation de l'encadrement des loyers, sauf prolongation"),
-         what=("Service-Public (verified 1 November 2026) and Public Sénat say 24 November; the Senate's committee says 23, and ANIL and the Assemblée bill no. 2039 say 25. The Senate voted a two-year extension on 21 October; the Assemblée nationale must now vote it unchanged (press reports say 18 or 19 November, not confirmed by its agenda). Until the scheme ends the cap applies where it applies. See our post for where things stand.",
-               "Service-Public (vérifié le 1er novembre 2026) et Public Sénat indiquent le 24 novembre ; la commission du Sénat indique le 23, et l'ANIL et la proposition de loi n° 2039 de l'Assemblée le 25. Le Sénat a voté une prolongation de deux ans le 21 octobre ; l'Assemblée nationale doit maintenant la voter sans modification (la presse indique le 18 ou le 19 novembre, non confirmé par son ordre du jour). Tant que le dispositif dure, l'encadrement s'applique là où il s'applique. Voir notre article pour le point sur le dossier."),
+    dict(k="cap", chk="2026-12-11", iso="2026-11-22", kind="inforce",
+         when=("From 22 November 2026", "À partir du 22 novembre 2026"),
+         title=("Rent caps extended by two years", "Encadrement des loyers prolongé de deux ans"),
+         what=("Loi n° 2026-1072 of 21 November 2026, published on 22 November, extends the rent-cap trial by two years, to ten in total, with no new areas. By our count it now runs to late November 2028. A tenant's action to reduce the rent is limited to one year, and the time to challenge a rent supplement is one year. See our post for the detail.",
+               "La loi n° 2026-1072 du 21 novembre 2026, publiée le 22 novembre, prolonge l'expérimentation de l'encadrement des loyers de deux ans, soit dix ans au total, sans nouveau territoire. D'après notre décompte, elle court désormais jusqu'à fin novembre 2028. L'action du locataire en diminution de loyer est limitée à un an, et le délai pour contester un complément de loyer est d'un an. Voir notre article pour le détail."),
          who=("Landlords in the nine territories", "Les bailleurs des neuf territoires"), post="blog-rent-caps-trial-ending"),
     dict(k="cfe", iso="2026-12-15", kind="fixed",
          when=("15 December 2026", "15 décembre 2026"),
@@ -135,6 +136,12 @@ CAL = [
          what=("In general the balance is due by 15 December inclusive, or the next working day if that is a weekend or holiday. Check whether you owe it: some furnished landlords are exempt.",
                "En général, le solde est dû au plus tard le 15 décembre inclus, ou le premier jour ouvrable suivant si c'est un week-end ou un jour férié. Vérifiez si vous la devez : certains loueurs en meublé en sont exonérés."),
          who=("Landlords who let furnished", "Les loueurs en meublé")),
+    dict(k="dpe", chk="2026-11-05", iso="2027-01-01", kind="fixed",
+         when=("1 January 2027", "1er janvier 2027"),
+         title=("Energy label (DPE): new calculation rules", "DPE : nouvelles règles de calcul"),
+         what=("Two arrêtés apply from this date. One (11 June 2026) makes the DPE count renewable energy and adds a new class, AO, for certain buildings. The other (19 August 2026) lowers the electricity conversion factor from 1.9 to 1.7, which can improve the label of an electrically heated home. A valid DPE stays valid. The ban on letting F and G homes depends on a separate bill that is not law yet.",
+               "Deux arrêtés s'appliquent à partir de cette date. L'un (11 juin 2026) fait prendre en compte les énergies renouvelables par le DPE et crée une nouvelle classe, AO, pour certains bâtiments. L'autre (19 août 2026) abaisse le facteur de conversion de l'électricité de 1,9 à 1,7, ce qui peut améliorer l'étiquette d'un logement chauffé à l'électricité. Un DPE valable reste valable. L'interdiction de louer les logements F et G dépend d'un projet de loi distinct qui n'est pas encore une loi."),
+         who=("Landlords of homes heated by electricity, and anyone who needs a new DPE", "Les bailleurs de logements chauffés à l'électricité, et toute personne qui doit faire un nouveau DPE")),
     dict(k="vac", iso="2027-01-01", kind="fixed",
          when=("1 January 2027", "1er janvier 2027"),
          title=("Vacancy tax: a single tax starts with the 2027 tax year", "Taxe sur la vacance : une taxe unique dès l'imposition 2027"),
@@ -230,7 +237,7 @@ def ics_file(lang):
         d = e["iso"].replace("-", ""); end = (datetime.date.fromisoformat(e["iso"]) + datetime.timedelta(days=1)).strftime("%Y%m%d")
         title = e["title"][i] + (" (" + KIND[lang]["expected"].lower() + ")" if e["kind"] == "expected" else "")
         desc = f'{e["when"][i]}. {e["what"][i]} {CALUI[lang]["src"]}: {SRC[e["k"]][2]} ({CALUI[lang]["checked"]} {fdate(e.get("chk", CHECKED), lang)}).'
-        L += ["BEGIN:VEVENT", f"UID:domegarde-calendar-{lang}-{n}-{e['iso']}@domegarde.com", "DTSTAMP:20261105T120000Z",
+        L += ["BEGIN:VEVENT", f"UID:domegarde-calendar-{lang}-{n}-{e['iso']}@domegarde.com", "DTSTAMP:20261211T120000Z",
               f"DTSTART;VALUE=DATE:{d}", f"DTEND;VALUE=DATE:{end}", "SUMMARY:" + _text("Domegarde: " + title if lang == "en" else "Domegarde : " + title),
               "DESCRIPTION:" + _text(desc), "TRANSP:TRANSPARENT",
               "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + _text(title), "TRIGGER:-P7D", "END:VALARM", "END:VEVENT"]

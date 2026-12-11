@@ -1,13 +1,14 @@
 ---
 title: Diagnostic de performance énergétique (DPE)
 excerpt: La note détermine si vous pouvez louer ou non. Les logements classés G sont interdits à la location depuis janvier 2025, les F le seront à partir de janvier 2028, et les loyers des F et G sont gelés d'ici là.
-updated: 2026-10-17
+updated: 2026-12-11
 status: draft
 stage: 0
 tier: stops
 order: 1
 reviewer: Un juriste pour le fond ; Claudia pour le français
 review:
+- Mis à jour le 11 décembre 2026 : le projet de loi logement a avancé. L'Assemblée a adopté un texte différent le 24 novembre (n° 372, lu : son article 6 remplace le critère de classe énergétique par un seuil d'énergie finale et supprime plusieurs alinéas de l'article 6 de la loi de 1989) ; la commission mixte paritaire a échoué le 2 décembre ; une nouvelle lecture est en cours. Rien n'est la loi et les interdictions de louer ci-dessus s'appliquent toujours. Voir l'article brouillon sur le DPE.
 - Mis à jour le 16 octobre 2026 : les interdictions de louer (G 2025, F 2028, E 2034), la validité de 10 ans, le gel du loyer F et G et le facteur d'électricité du 1er janvier 2027 ont été vérifiés sur Service-Public. Le projet de loi logement (article 6) pourrait modifier les interdictions s'il est voté : revérifier. Voir l'article brouillon sur le DPE.
 - Vérifier chaque chiffre, date, numéro d'article et amende sur le texte officiel. Le catalogue a été écrit à partir de sources secondaires et Légifrance n'était pas accessible.
 - Les fourchettes de coût et de délai sont des estimations de marché pour la région parisienne, pas la loi : les présenter comme des estimations ou les retirer.

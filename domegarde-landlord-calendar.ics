@@ -6,29 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Domegarde: landlord's calendar\, France
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-UID:domegarde-calendar-en-2-2026-11-24@domegarde.com
-DTSTAMP:20261105T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Domegarde: Rent-cap trial due to end unless Parliament extends it
-DESCRIPTION:24 November 2026 (23 or 25 in some sources). Service-Public (ve
- rified 1 November 2026) and Public Sénat say 24 November\; the Senate's c
- ommittee says 23\, and ANIL and the Assemblée bill no. 2039 say 25. The S
- enate voted a two-year extension on 21 October\; the Assemblée nationale 
- must now vote it unchanged (press reports say 18 or 19 November\, not conf
- irmed by its agenda). Until the scheme ends the cap applies where it appli
- es. See our post for where things stand. Source: https://www.service-publi
- c.gouv.fr/particuliers/vosdroits/F1314 (Checked 5 November 2026).
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Rent-cap trial due to end unless Parliament extends it
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:domegarde-calendar-en-3-2026-12-15@domegarde.com
-DTSTAMP:20261105T120000Z
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Domegarde: Business property tax (CFE): balance due
@@ -46,7 +25,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:domegarde-calendar-en-4-2027-01-01@domegarde.com
-DTSTAMP:20261105T120000Z
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Domegarde: Energy label (DPE): new calculation rules
+DESCRIPTION:1 January 2027. Two arrêtés apply from this date. One (11 Jun
+ e 2026) makes the DPE count renewable energy and adds a new class\, AO\, f
+ or certain buildings. The other (19 August 2026) lowers the electricity co
+ nversion factor from 1.9 to 1.7\, which can improve the label of an electr
+ ically heated home. A valid DPE stays valid. The ban on letting F and G ho
+ mes depends on a separate bill that is not law yet. Source: https://www.se
+ rvice-public.gouv.fr/particuliers/vosdroits/F16096 (Checked 5 November 202
+ 6).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Energy label (DPE): new calculation rules
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:domegarde-calendar-en-5-2027-01-01@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Domegarde: Vacancy tax: a single tax starts with the 2027 tax year
@@ -63,8 +63,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-en-5-2027-01-15@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-en-6-2027-01-15@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Domegarde: IRL for Q4 2026 expected (expected)
@@ -81,8 +81,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-en-7-2027-04-15@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-en-8-2027-04-15@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Domegarde: IRL for Q1 2027 expected (expected)
@@ -97,8 +97,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-en-8-2027-07-15@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-en-9-2027-07-15@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Domegarde: IRL for Q2 2027 expected (expected)
@@ -113,8 +113,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-en-9-2027-07-31@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-en-10-2027-07-31@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Domegarde: Cap on rent increases at relet or renewal: due to end un

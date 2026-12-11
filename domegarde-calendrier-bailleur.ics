@@ -6,33 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Domegarde : calendrier du bailleur\, France
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-UID:domegarde-calendar-fr-2-2026-11-24@domegarde.com
-DTSTAMP:20261105T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Domegarde : Fin prévue de l'expérimentation de l'encadrement des 
- loyers\, sauf prolongation
-DESCRIPTION:24 novembre 2026 (23 ou 25 selon certaines sources). Service-Pu
- blic (vérifié le 1er novembre 2026) et Public Sénat indiquent le 24 nov
- embre \; la commission du Sénat indique le 23\, et l'ANIL et la propositi
- on de loi n° 2039 de l'Assemblée le 25. Le Sénat a voté une prolongati
- on de deux ans le 21 octobre \; l'Assemblée nationale doit maintenant la 
- voter sans modification (la presse indique le 18 ou le 19 novembre\, non c
- onfirmé par son ordre du jour). Tant que le dispositif dure\, l'encadreme
- nt s'applique là où il s'applique. Voir notre article pour le point sur 
- le dossier. Source: https://www.service-public.gouv.fr/particuliers/vosdro
- its/F1314 (Vérifié le 5 novembre 2026).
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fin prévue de l'expérimentation de l'encadrement des loyers\,
-  sauf prolongation
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:domegarde-calendar-fr-3-2026-12-15@domegarde.com
-DTSTAMP:20261105T120000Z
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Domegarde : CFE : solde à payer
@@ -50,7 +25,29 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:domegarde-calendar-fr-4-2027-01-01@domegarde.com
-DTSTAMP:20261105T120000Z
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Domegarde : DPE : nouvelles règles de calcul
+DESCRIPTION:1er janvier 2027. Deux arrêtés s'appliquent à partir de cett
+ e date. L'un (11 juin 2026) fait prendre en compte les énergies renouvela
+ bles par le DPE et crée une nouvelle classe\, AO\, pour certains bâtimen
+ ts. L'autre (19 août 2026) abaisse le facteur de conversion de l'électri
+ cité de 1\,9 à 1\,7\, ce qui peut améliorer l'étiquette d'un logement 
+ chauffé à l'électricité. Un DPE valable reste valable. L'interdiction 
+ de louer les logements F et G dépend d'un projet de loi distinct qui n'es
+ t pas encore une loi. Source: https://www.service-public.gouv.fr/particuli
+ ers/vosdroits/F16096 (Vérifié le 5 novembre 2026).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DPE : nouvelles règles de calcul
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:domegarde-calendar-fr-5-2027-01-01@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Domegarde : Taxe sur la vacance : une taxe unique dès l'imposition
@@ -69,8 +66,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-fr-5-2027-01-15@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-fr-6-2027-01-15@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Domegarde : IRL du T4 2026 attendu (attendu)
@@ -87,8 +84,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-fr-7-2027-04-15@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-fr-8-2027-04-15@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Domegarde : IRL du T1 2027 attendu (attendu)
@@ -103,8 +100,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-fr-8-2027-07-15@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-fr-9-2027-07-15@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Domegarde : IRL du T2 2027 attendu (attendu)
@@ -119,8 +116,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:domegarde-calendar-fr-9-2027-07-31@domegarde.com
-DTSTAMP:20261105T120000Z
+UID:domegarde-calendar-fr-10-2027-07-31@domegarde.com
+DTSTAMP:20261211T120000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Domegarde : Plafonnement des hausses à la relocation ou au renouve
