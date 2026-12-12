@@ -1,8 +1,28 @@
 ---
 title: Nouveautés
 excerpt: Ce que nous avons mis en ligne, du plus récent au plus ancien : l'application (Produit) et ce site (Site). Les dates sont celles du jour de la mise en ligne.
-updated: 2026-10-16
+updated: 2026-12-12
 ---
+## 2026-12-12 | Une visite du produit et une page d'actualités | Site
+
+- Une nouvelle page Produit : une visite de tout ce qui fonctionne aujourd'hui, avec des captures de l'application, les outils gratuits, et ce qui arrive ensuite.
+- Le blog s'appelle désormais Actualités, avec les dernières nouveautés du produit en haut.
+- La page des tarifs signale « Prévu » pour les fonctions qui ne sont pas encore construites.
+
+## 2026-12-11 | Le calendrier du bailleur tenu à jour | Site
+
+- Les dates passées sont désormais marquées « Passé », et le fichier d'agenda ne les contient plus.
+- Nouvelles entrées : la prolongation de l'encadrement des loyers de novembre, et les changements du DPE du 1er janvier 2027.
+
+## 2026-12-11 | Encadrement des loyers prolongé | Produit
+
+- Le point sur l'encadrement des loyers dans la liste de conformité reflète désormais la prolongation de deux ans votée par le Parlement en novembre.
+
+## 2026-11-05 | Notice d'information mise à jour et date de l'encadrement des loyers | Produit
+
+- Le point de la liste sur la notice d'information annexée au bail cite désormais l'arrêté du 9 octobre 2026.
+- Le point sur l'encadrement des loyers affiche la date de fin corrigée de l'expérimentation.
+
 ## 2026-10-16 | Un calculateur du dépôt de garantie | Site
 
 - Un troisième outil gratuit : le dernier jour pour rendre le dépôt de garantie (un ou deux mois à partir des clés) et la pénalité de retard de 10 % par mois. Règles de Service-Public, vérifiées le 16 octobre 2026 ; rien de ce que vous saisissez ne quitte votre navigateur.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog — Domegarde</title>
+<title>Actualités — Domegarde</title>
 <meta name="description" content="Ce que Domegarde construit, et des explications sur les changements des règles de la location en France, avec leurs sources.">
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,7 +17,7 @@
 <link rel="alternate" type="application/rss+xml" title="Blog Domegarde" href="/feed-fr.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Domegarde">
-<meta property="og:title" content="Blog — Domegarde">
+<meta property="og:title" content="Actualités — Domegarde">
 <meta property="og:description" content="Ce que Domegarde construit, et des explications sur les changements des règles de la location en France, avec leurs sources.">
 <meta property="og:url" content="https://www.domegarde.com/blog-fr.html">
 <meta property="og:locale" content="fr_FR">
@@ -42,9 +42,10 @@
     </a>
     <nav class="nav-links" aria-label="Principal">
       <a href="index-fr.html">Accueil</a>
+      <a href="produit.html">Produit</a>
       <a href="about-fr.html">À propos</a>
       <a href="pricing-fr.html">Tarifs</a>
-      <a href="blog-fr.html" class="active" aria-current="page">Blog</a>
+      <a href="blog-fr.html" class="active" aria-current="page">Actualités</a>
       <a href="get-started-fr.html" class="nav-mobile">Commencer</a>
       <a href="https://domegarde-app.vercel.app/login" class="nav-mobile">Se connecter</a>
     </nav>
@@ -60,10 +61,40 @@
 <main id="main">
   <section class="hero" style="padding-bottom: 24px;">
     <div class="wrap" style="max-width: 860px;">
-      <div class="eyebrow">Blog</div>
+      <div class="eyebrow">Actualités</div>
       <h1 style="font-size: clamp(2.2rem, 4.2vw, 3.3rem);">Ce que nous construisons, et ce qui change dans l&#x27;immobilier en France.</h1>
       <p class="hero-sub" style="max-width: 60ch; font-size: 1.15rem;">De courtes nouvelles de Domegarde, et des explications claires sur les règles de la location en France, avec leurs sources. De l&#x27;information, pas un conseil juridique.</p>
       <p class="rss-link"><a href="feed-fr.xml">Flux RSS</a></p>
+    </div>
+  </section>
+  <section id="updates" style="padding-top: 0;">
+    <div class="wrap" style="max-width: 860px;">
+      <div class="status-group reveal" style="margin-top: 40px;">
+        <h2>Nouveautés du produit</h2>
+        <p class="section-blurb">Ce que nous avons livré récemment, des plus récentes aux plus anciennes. <a href="nouveautes.html">Toutes les nouveautés <span aria-hidden="true">→</span></a></p>
+      </div>
+      <div class="post-list">
+        <article class="post-card reveal">
+          <p class="post-card-meta"><time datetime="2026-12-12">12 décembre 2026</time> <span class="log-tag">Site</span></p>
+          <h3><a href="nouveautes.html#d-2026-12-12-une-visite-du-produit-et-une-page-d-actualites">Une visite du produit et une page d&#x27;actualités</a></h3>
+          <p>Une nouvelle page Produit : une visite de tout ce qui fonctionne aujourd&#x27;hui, avec des captures de l&#x27;application, les outils gratuits, et ce qui arrive ensuite.</p>
+        </article>
+        <article class="post-card reveal">
+          <p class="post-card-meta"><time datetime="2026-12-11">11 décembre 2026</time> <span class="log-tag">Site</span></p>
+          <h3><a href="nouveautes.html#d-2026-12-11-le-calendrier-du-bailleur-tenu-a-jour">Le calendrier du bailleur tenu à jour</a></h3>
+          <p>Les dates passées sont désormais marquées « Passé », et le fichier d&#x27;agenda ne les contient plus.</p>
+        </article>
+        <article class="post-card reveal">
+          <p class="post-card-meta"><time datetime="2026-12-11">11 décembre 2026</time> <span class="log-tag">Produit</span></p>
+          <h3><a href="nouveautes.html#d-2026-12-11-encadrement-des-loyers-prolonge">Encadrement des loyers prolongé</a></h3>
+          <p>Le point sur l&#x27;encadrement des loyers dans la liste de conformité reflète désormais la prolongation de deux ans votée par le Parlement en novembre.</p>
+        </article>
+        <article class="post-card reveal">
+          <p class="post-card-meta"><time datetime="2026-11-05">5 novembre 2026</time> <span class="log-tag">Produit</span></p>
+          <h3><a href="nouveautes.html#d-2026-11-05-notice-d-information-mise-a-jour-et-date-de-l-encadrement-de">Notice d&#x27;information mise à jour et date de l&#x27;encadrement des loyers</a></h3>
+          <p>Le point de la liste sur la notice d&#x27;information annexée au bail cite désormais l&#x27;arrêté du 9 octobre 2026.</p>
+        </article>
+      </div>
     </div>
   </section>
   <section id="building" style="padding-top: 0;">
@@ -73,6 +104,12 @@
         <p class="section-blurb">Les nouveautés du produit, et pourquoi.</p>
       </div>
       <div class="post-list">
+        <article class="post-card reveal">
+          <p class="post-card-meta"><time datetime="2026-12-12">12 décembre 2026</time> <mark class="todo">Brouillon</mark></p>
+          <h3><a href="blog-how-we-check-the-law-fr.html">Comment nous vérifions le droit, et ce que nous disons quand nous ne sommes pas sûrs</a></h3>
+          <p>Domegarde détermine quelles règles s&#x27;appliquent à votre bien. Voici d&#x27;où viennent ces règles, comment nous les revérifions, ce que nous avons déjà corrigé, et ce qu&#x27;un juriste n&#x27;a pas encore relu.</p>
+          <p class="post-more"><a href="blog-how-we-check-the-law-fr.html">Lire l'article <span aria-hidden="true">→</span><span class="sr-only">: Comment nous vérifions le droit, et ce que nous disons quand nous ne sommes pas sûrs</span></a></p>
+        </article>
         <article class="post-card reveal">
           <p class="post-card-meta"><time datetime="2026-10-16">16 octobre 2026</time> <mark class="todo">Brouillon</mark></p>
           <h3><a href="blog-now-in-french-and-english-fr.html">Domegarde fonctionne désormais en français et en anglais</a></h3>
@@ -89,6 +126,12 @@
         <p class="section-blurb">Les changements de règles qui concernent les propriétaires, expliqués avec leurs sources. Chaque article indique la date de sa dernière vérification.</p>
       </div>
       <div class="post-list">
+        <article class="post-card reveal">
+          <p class="post-card-meta"><time datetime="2026-12-12">12 décembre 2026</time> <mark class="todo">Brouillon</mark></p>
+          <h3><a href="blog-yearly-rent-revision-fr.html">La révision annuelle du loyer : comment elle fonctionne, et la date à ne pas manquer</a></h3>
+          <p>Si votre bail comporte une clause d&#x27;indexation, vous pouvez augmenter le loyer une fois par an avec l&#x27;indice de l&#x27;Insee. Vous avez un an pour le demander, l&#x27;augmentation n&#x27;est jamais rétroactive, et elle est interdite pour les logements les moins performants. Comment le calcul fonctionne, avec un exemple.</p>
+          <p class="post-more"><a href="blog-yearly-rent-revision-fr.html">Lire l'article <span aria-hidden="true">→</span><span class="sr-only">: La révision annuelle du loyer : comment elle fonctionne, et la date à ne pas manquer</span></a></p>
+        </article>
         <article class="post-card reveal">
           <p class="post-card-meta"><time datetime="2026-10-16">16 octobre 2026</time> <mark class="todo">Brouillon</mark></p>
           <h3><a href="blog-rent-caps-trial-ending-fr.html">Encadrement des loyers : prolongé de deux ans</a></h3>
@@ -134,6 +177,7 @@
       <div class="footer-col">
         <p class="footer-title">Produit</p>
         <a href="index-fr.html">Accueil</a>
+        <a href="produit.html">Produit</a>
         <a href="pricing-fr.html">Tarifs</a>
         <a href="ce-qui-arrive.html">Ce qui arrive</a>
         <a href="nouveautes.html">Nouveautés</a>
@@ -145,7 +189,7 @@
         <p class="footer-title">Entreprise</p>
         <a href="about-fr.html">À propos</a>
         <a href="en-bref.html">Domegarde en bref</a>
-        <a href="blog-fr.html">Blog</a>
+        <a href="blog-fr.html">Actualités</a>
         <a href="about-fr.html#contact">Contact</a>
         <a href="notre-histoire.html">Notre histoire (brouillon)</a>
         <a href="en-quoi-nous-different.html">En quoi nous sommes différents (brouillon)</a>

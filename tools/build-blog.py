@@ -33,7 +33,7 @@ SECTIONS = {  # key -> label, blurb (per language); order = order on the blog pa
 }
 T = {
     "en": dict(
-        blog="Blog", blog_title="Blog", all_posts="← All posts", draft="Draft", read="Read the post",
+        blog="News", blog_title="News", all_posts="← All news", draft="Draft", read="Read the post",
         min_read="min read", by="By", team="The Domegarde team", sources="Sources", checked="Last checked",
         h1="What we're building, and what's changing in French property.",
         sub="Short updates on Domegarde, and plain-English explainers on French rental rules, each with its sources. Information, not legal advice.",
@@ -52,7 +52,7 @@ T = {
         internal_note="Internal page: not linked from the site and not in the sitemap.",
     ),
     "fr": dict(
-        blog="Blog", blog_title="Blog", all_posts="← Tous les articles", draft="Brouillon", read="Lire l'article",
+        blog="Actualités", blog_title="Actualités", all_posts="← Toutes les actualités", draft="Brouillon", read="Lire l'article",
         min_read="min de lecture", by="Par", team="L'équipe Domegarde", sources="Sources", checked="Dernière vérification",
         h1="Ce que nous construisons, et ce qui change dans l'immobilier en France.",
         sub="De courtes nouvelles de Domegarde, et des explications claires sur les règles de la location en France, avec leurs sources. De l'information, pas un conseil juridique.",
@@ -82,6 +82,7 @@ POSTS_ALL = []   # (slug, date, by_lang), newest first
 PAGES = {  # simple pages written as text files: key -> output file per language, eyebrow per language
     "facts": {"files": {"en": "facts.html", "fr": "en-bref.html"}, "eyebrow": {"en": "Key facts", "fr": "L'essentiel"}},
     "changelog": {"files": {"en": "whats-new.html", "fr": "nouveautes.html"}, "eyebrow": {"en": "Changelog", "fr": "Journal des nouveautés"}},
+    "product": {"files": {"en": "product.html", "fr": "produit.html"}, "eyebrow": {"en": "The product", "fr": "Le produit"}},
     "tools": {"files": {"en": "tools.html", "fr": "outils.html"}, "eyebrow": {"en": "Free tools", "fr": "Outils gratuits"}},
     "irl": {"files": {"en": "irl-calculator.html", "fr": "calculateur-irl.html"}, "eyebrow": {"en": "Free tool", "fr": "Outil gratuit"}, "scripts": ["/irl.js"]},
     "deposit": {"files": {"en": "deposit-calculator.html", "fr": "calculateur-depot-garantie.html"}, "eyebrow": {"en": "Free tool", "fr": "Outil gratuit"}, "scripts": ["/deposit.js"]},
@@ -173,6 +174,9 @@ def markdown(body, lang):
         if not lines: continue
         if lines[0].startswith(":::placeholder"):
             out.append(placeholder(lines, lang)); continue
+        mi = re.match(r'^!\[([^\]]*)\]\((\S+)\)$', lines[0]) if len(lines) == 1 else None
+        if mi:   # a screenshot on its own line: ![description](/assets/screens/file.webp)
+            out.append(f'<figure class="shot-fig"><img class="shot-img" src="{esc(mi.group(2))}" alt="{esc(mi.group(1))}" loading="lazy" decoding="async"></figure>'); continue
         if lines[0].startswith("## "):
             t = lines[0][3:].strip(); out.append(f'<h2 id="{slugify(t)}">{inline(t, lang)}</h2>')
             lines = lines[1:]
@@ -239,6 +243,9 @@ def header(lang, own_file, other_file, active_blog=True):
     assert f'<a href="{blog}">' in h, "the header has no Blog link: add it to the site pages first"
     if active_blog:
         h = h.replace(f'<a href="{blog}">', f'<a href="{blog}" class="active" aria-current="page">', 1)
+    nav = re.search(r'<nav class="nav-links".*?</nav>', h, flags=re.S).group(0)
+    if f'<a href="{own_file}">' in nav and not active_blog:   # a page that has its own link in the main menu (for example Product)
+        h = h.replace(nav, nav.replace(f'<a href="{own_file}">', f'<a href="{own_file}" class="active" aria-current="page">', 1), 1)
     sw = "index-fr.html" if lang == "en" else "index.html"
     assert h.count(f'<a href="{sw}" class="lang-switch"') == 1, "language switch not found in header"
     return h.replace(f'<a href="{sw}" class="lang-switch"', f'<a href="{other_file}" class="lang-switch"')
@@ -382,6 +389,35 @@ def render_post(slug, date, p, lang, other):
     page += footer(lang) + '\n\n<script src="/main.js"></script>\n</body>\n</html>\n'
     return page
 
+UPDATES_T = {"en": ("Product updates", "What we have shipped lately, newest first.", "All product updates", "whats-new.html"),
+             "fr": ("Nouveautés du produit", "Ce que nous avons livré récemment, des plus récentes aux plus anciennes.", "Toutes les nouveautés", "nouveautes.html")}
+def updates_strip(lang, n=4):
+    """The latest entries of the changelog (blog-src/page-changelog.<lang>.md), shown at the top of the news page."""
+    label, blurb, more, href = UPDATES_T[lang]
+    body = parse_page(os.path.join(ROOT, "blog-src", f"page-changelog.{lang}.md"))["body"]
+    cards = []
+    for e in [x for x in re.split(r"(?m)^## ", body.strip()) if x.strip()][:n]:
+        head_line, _, rest = e.partition("\n")
+        m = re.match(r"(\d{4}-\d{2}-\d{2}) \| (.+?) \| (.+)$", head_line.strip()); date, title, tag = m.groups()
+        first = next((l[2:] for l in rest.split("\n") if l.startswith("- ")), "")
+        cards.append(f'''        <article class="post-card reveal">
+          <p class="post-card-meta"><time datetime="{date}">{fmt_date(date, lang)}</time> <span class="log-tag">{esc(tag)}</span></p>
+          <h3><a href="{href}#d-{date}-{slugify(title)}">{inline(title, lang)}</a></h3>
+          <p>{inline(first, lang)}</p>
+        </article>''')
+    return f'''  <section id="updates" style="padding-top: 0;">
+    <div class="wrap" style="max-width: 860px;">
+      <div class="status-group reveal" style="margin-top: 40px;">
+        <h2>{esc(label)}</h2>
+        <p class="section-blurb">{esc(blurb)} <a href="{href}">{esc(more)} <span aria-hidden="true">→</span></a></p>
+      </div>
+      <div class="post-list">
+{chr(10).join(cards)}
+      </div>
+    </div>
+  </section>
+'''
+
 def render_index(posts, lang, other):
     t = T[lang]; own = blog_file(lang)
     page = head(lang, t["blog_title"], t["desc"], own, blog_file("en"), blog_file("fr"))
@@ -395,6 +431,7 @@ def render_index(posts, lang, other):
     </div>
   </section>
 '''
+    page += updates_strip(lang)
     for key in SECTIONS:
         label, blurb = SECTIONS[key][lang]
         cards = []

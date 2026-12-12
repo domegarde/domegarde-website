@@ -1,8 +1,28 @@
 ---
 title: What's new
 excerpt: What we have shipped, newest first: the app (Product) and this website (Website). Dates are the days the change went live.
-updated: 2026-10-16
+updated: 2026-12-12
 ---
+## 2026-12-12 | A product tour and a news page | Website
+
+- A new Product page: a tour of everything that works today, with screens from the app, the free tools, and what is coming next.
+- The blog is now called News, with the latest product updates at the top.
+- The pricing page marks the features that are not built yet as "Planned".
+
+## 2026-12-11 | The landlord's calendar kept up to date | Website
+
+- Dates that have passed are now marked "Past", and the calendar file no longer includes them.
+- New entries: the rent-cap extension of November, and the energy-label changes of 1 January 2027.
+
+## 2026-12-11 | Rent caps extended | Product
+
+- The rent-cap item in the checklist now reflects the two-year extension that Parliament passed in November.
+
+## 2026-11-05 | Updated information leaflet and rent-cap date | Product
+
+- The checklist item for the information leaflet attached to a lease now cites the order of 9 October 2026.
+- The rent-cap item shows the corrected end date of the trial.
+
 ## 2026-10-16 | A security deposit calculator | Website
 
 - A third free tool: the last day to return a tenant's deposit (one or two months from the keys), and the 10% monthly late penalty. Rules from Service-Public, checked 16 October 2026; nothing you type leaves your browser.
